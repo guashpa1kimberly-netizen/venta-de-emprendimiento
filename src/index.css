@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-script {
+    font-family: 'Caveat', cursive, sans-serif;
+  }
+}
+
+/* Subtle background stars and sparkles pattern */
+.bg-kiki-pattern {
+  background-color: #ffffff;
+  background-image: 
+    radial-gradient(circle at 15% 20%, rgba(186, 230, 253, 0.45) 0%, transparent 28%),
+    radial-gradient(circle at 85% 15%, rgba(224, 242, 254, 0.6) 0%, transparent 24%),
+    radial-gradient(circle at 50% 80%, rgba(186, 230, 253, 0.35) 0%, transparent 32%),
+    radial-gradient(circle at 90% 85%, rgba(224, 242, 254, 0.5) 0%, transparent 22%);
+}

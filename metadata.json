@@ -1,0 +1,6 @@
+{
+  "name": "Kiki — Cosas cools, para gente única",
+  "description": "Tienda digital Kiki con pantalla de bienvenida, selección de usuario, inicio de sesión y catálogo exclusivo de productos cools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
